@@ -409,3 +409,12 @@ A dated record of what was found, how it was verified, and decisions taken.
 - Status on 8 December 2026 (live PR page): open, ready for review since 9 November 2026, all checks passed (8 successful, 2 skipped), no reviews and no maintainer comments. The branch is out of date with the base branch but can be merged cleanly; merging is blocked only by the required approving review. The WIP label is still on the PR.
 - Posted one polite follow-up comment on the PR (no @mentions), offering to adjust the format or split the change by chain. No further reminders are planned; I will wait for a review.
 - Evidence: [Live PR](https://github.com/duneanalytics/spellbook/pull/10124). No screenshot was saved on 8 December 2026.
+
+
+**DefiLlama: VGBP audit (no change needed)**
+- DefiLlama's VGBP entry (peggedData.ts, id "292", checked 8 Dec 2026) lists VGBP on Solana, Celo, Base and Ethereum. The addresses match those verified on the explorers on 13 and 15 Oct (Solscan, Celoscan, Basescan): Solana 5H4voZhzySsVvwVYDAKku8MZGuYBC7cXaBKDPW4YHWW1, Celo 0x7ae4265ecfc1f31bc0e112dfcfe3d78e01f4bb7f, Base 0xaeb4bb7debd1e5e82266f7c3b5cff56b3a7bf411, and Ethereum 0x34C9C643Becd939c950bB9F141E35777559817CB (the empty contract recorded on 20 Oct and 22 Nov). Not checked against VNX's own site.
+- DefiLlama's live page (8 Dec 2026) shows Solana 72,689.69, Celo 28,606.18, Base 25,299.32 and Ethereum 0, total 126,595.19. The 15 Oct register total was 126,595.21; the 0.02 difference is on Solana.
+- The entry names the issuer as VNX Global Ltd., licensed under a Class M digital assets business licence issued by the Bermuda Monetary Authority, as in the 13 Oct entry. It was not checked against the Bermuda Monetary Authority's own register.
+- Observation: the "Check the code" link on DefiLlama's VGBP page leads to a path that does not exist on master (src/adapters/peggedAssets/vnx-british-pound, 404). The cause was not investigated; no change proposed.
+- Open question: some third-party sites describe VNX's licence as Liechtenstein-based; this has not been verified against an official source and is not used here.
+- Evidence: [DefiLlama VGBP page](https://github.com/vijetarajput/vijeta-research/blob/main/open-source-contributions/defillama/evidence/2026-12-08_defillama_vgbp_page.png) · [peggedData.ts entry (id 292)](https://github.com/vijetarajput/vijeta-research/blob/main/open-source-contributions/defillama/evidence/2026-12-08_defillama_vgbp_peggeddata_entry.png)
