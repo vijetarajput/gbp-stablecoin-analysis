@@ -400,3 +400,12 @@ A dated record of what was found, how it was verified, and decisions taken.
 - Six-token market capitalisation of $30.2M (13 Oct 2026, CoinGecko coin-level sum) ≈ £22.8M, about 0.057% of the Bank's £40bn temporary issuance guardrail (about 1 in 1,755). Calculation: 30.2M × 0.7548 = 22.79M; 22.79M ÷ 40,000M. The guardrail is used as a scale reference only.
 - Of the Bank's criteria, volumes/values and nature of transactions are covered by the data in this register; substitutability and interconnectedness were not measured directly.
 - Evidence: 2026-11-25_BoE_spot-USD_2026-10-13.png
+
+---
+
+## 8 December 2026
+
+**Dune spellbook PR #10124 (tGBP prices): status check and follow-up**
+- Status on 8 December 2026 (live PR page): open, ready for review since 9 November 2026, all checks passed (8 successful, 2 skipped), no reviews and no maintainer comments. The branch is out of date with the base branch but can be merged cleanly; merging is blocked only by the required approving review. The WIP label is still on the PR.
+- Posted one polite follow-up comment on the PR (no @mentions), offering to adjust the format or split the change by chain. No further reminders are planned; I will wait for a review.
+- Evidence: [Live PR](https://github.com/duneanalytics/spellbook/pull/10124). No screenshot was saved on 8 December 2026.
