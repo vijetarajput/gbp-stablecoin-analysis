@@ -418,3 +418,20 @@ A dated record of what was found, how it was verified, and decisions taken.
 - Observation: the "Check the code" link on DefiLlama's VGBP page leads to a path that does not exist on master (src/adapters/peggedAssets/vnx-british-pound, 404). The cause was not investigated; no change proposed.
 - Open question: some third-party sites describe VNX's licence as Liechtenstein-based; this has not been verified against an official source and is not used here.
 - Evidence: [DefiLlama VGBP page](https://github.com/vijetarajput/vijeta-research/blob/main/open-source-contributions/defillama/evidence/2026-12-08_defillama_vgbp_page.png) · [peggedData.ts entry (id 292)](https://github.com/vijetarajput/vijeta-research/blob/main/open-source-contributions/defillama/evidence/2026-12-08_defillama_vgbp_peggeddata_entry.png)
+
+
+**DefiLlama: GBPm (Mento British Pound) on Monad, supply check (no change proposed)**
+
+I compared the Monad supply of GBPm (contract 0x39bb4E0a204412bB98e821d25e7d955e69d40Fd1) across three sources on 8 December 2026.
+
+- My 6 November 2026 entry: 92,352.64 GBPm (92 holders, 2,309 transfers).
+- Monadscan, 8 December 2026: Max Total Supply 959.26820255 GBPm, 106 holders, 2,598 transfers. The contract's totalSupply() returns 959268202550000000000, which is 959.26820255 with 18 decimals.
+- DefiLlama GBPm page, 8 December 2026: Monad 10,359.94, Celo 101,917.74, total circulating 112,277.67.
+
+The top row of the Monadscan transfer list showed a transfer of 9,400.66 GBPm to the null address 0x000...000 (a burn), labelled "7 hrs ago" when I took the screenshot. 10,359.94 minus 9,400.66 is 959.28, which is close to the on-chain supply of 959.27. So the DefiLlama Monad figure may simply be a snapshot from before this burn. This is my reading only. I have not confirmed the exact time of the burn (the page showed a relative time and a shortened transaction hash) or the time of DefiLlama's last update.
+
+The second contract, 0xddF082068Caa5B941ED8c603ADf0cecBdBb59f8E, still shows no transactions. My 6 November open question (whether this empty contract is a planned replacement or an error) is unchanged.
+
+I am not opening an issue or a pull request. I will check the DefiLlama GBPm page again in the next day or two. If Monad still does not match the on-chain supply, I will ask DefiLlama a polite question with this evidence. The paper is unchanged: its 6 November figure is dated.
+
+Evidence: [Monadscan token page](https://github.com/vijetarajput/vijeta-research/blob/main/open-source-contributions/defillama/evidence/2026-12-08_monadscan_gbpm_0x39bb.png), [Monadscan totalSupply](https://github.com/vijetarajput/vijeta-research/blob/main/open-source-contributions/defillama/evidence/2026-12-08_monadscan_gbpm_totalsupply.png), [Monadscan second contract](https://github.com/vijetarajput/vijeta-research/blob/main/open-source-contributions/defillama/evidence/2026-12-08_monadscan_gbpm_0xddf0.png), [DefiLlama GBPm page](https://github.com/vijetarajput/vijeta-research/blob/main/open-source-contributions/defillama/evidence/2026-12-08_defillama_gbpm_page.png).
